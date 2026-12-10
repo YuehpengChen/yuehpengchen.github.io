@@ -1,3 +1,25 @@
-:root{color-scheme:light;--ink:#2f3031;--muted:#555;--blue:#284783;--line:#e4e4e4}*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC",sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}.skip{position:absolute;top:-90px;background:white;padding:.5rem;z-index:2}.skip:focus{top:0}header{box-shadow:0 4px 15px #0000000e;background:#fff}.bar{width:min(1044px,calc(100% - 64px));min-height:64px;margin:auto;display:grid;grid-template-columns:37% 1fr;align-items:center}.brand{font-weight:750;color:#111;font-size:1.27rem;letter-spacing:-.02em}nav{display:flex;align-items:center;flex-wrap:wrap}nav a{color:#111;font-weight:650;font-size:.9rem;padding:13px 14px}nav a[aria-current=page],nav a:hover{background:#e9e9e9;text-decoration:none}.wrap{width:min(1120px,calc(100% - 64px));margin-inline:auto;padding:38px 0 43px}.home{min-height:307px}.inside{min-height:320px}.intro{display:grid;grid-template-columns:150px minmax(0,1fr);gap:21px;align-items:start}.portrait{border-radius:50%;margin-top:8px;display:block}.intro h1,h1{font-size:1.17rem;line-height:1.4;margin:0 0 .4rem}h1 span{font-weight:600;color:var(--muted);margin-inline-start:.22em}.inside h1{font-size:1.45rem;margin-bottom:.8rem}p{margin:0 0 .62rem}.intro{margin-bottom:.65rem}.research article{border-bottom:1px solid var(--line);padding:.7rem 0 1rem}.research article:last-child{border:0}h3{font-size:1rem;margin:0}.papers{list-style:none;margin:0;padding:0}.papers li{display:grid;grid-template-columns:3.7rem 1fr;gap:.5rem;padding:.68rem 0}.papers li+li{border-top:1px solid var(--line)}.papers p,.year{font-size:.88rem;color:var(--muted);margin:0}.year{padding-top:.06rem}footer{background:#f7f7f7;text-align:center;color:#585858;min-height:225px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px}footer p{font-size:.78rem;margin:0}.footer-links{display:flex;gap:14px;align-items:center}.footer-links a{color:#6a6a6a;display:grid;place-items:center;min-width:26px;min-height:30px}.footer-links a:hover{color:var(--blue)}.footer-links svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-@media(max-width:760px){.bar{display:flex;flex-direction:column;align-items:flex-start;gap:.15rem;padding-top:9px}.bar,.wrap{width:calc(100% - 36px)}nav{margin-left:-.45rem}nav a{padding:.55rem .45rem;font-size:.81rem}.wrap{padding-block:28px}.intro{gap:14px;grid-template-columns:88px minmax(0,1fr)}.portrait{width:88px;height:88px}.home{min-height:0}footer{min-height:150px}}
-@media(max-width:400px){.intro{grid-template-columns:1fr}.portrait{width:76px;height:76px}.papers li{grid-template-columns:3rem 1fr}}
+:root{color-scheme:light;--text:#222;--muted:#535353;--line:#ddd;--link:#183e75}
+*{box-sizing:border-box}
+body{margin:0;background:white;color:var(--text);font:16px/1.65 system-ui,-apple-system,"PingFang TC",sans-serif}
+a{color:var(--link);text-underline-offset:.17em}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.wrap,.bar{width:min(760px,calc(100% - 40px));margin-inline:auto}
+.skip{position:absolute;top:-100px;background:#fff;padding:.4rem}
+.skip:focus{top:0}
+.bar{padding:20px 0 14px;border-bottom:1px solid var(--line)}
+.brand{color:var(--text);font-weight:600;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:.15rem 1.1rem;margin-top:.3rem;font-size:.9rem}
+nav a{padding:.13rem 0;text-decoration:none}
+nav a:hover,nav a[aria-current=page]{text-decoration:underline}
+main{padding:29px 0 24px}
+h1{font-size:1.4rem;line-height:1.35;margin:0 0 .85rem}
+h1 span{color:var(--muted);font-size:.8em;margin-inline-start:.35em}
+h3{font-size:1rem;margin:0 0 .25rem}
+p{margin:0 0 .85rem}
+.research article{margin-bottom:1.15rem}
+.papers{list-style:none;margin:0;padding:0}
+.papers li{display:grid;grid-template-columns:3.2rem minmax(0,1fr);gap:.45rem;margin-bottom:.65rem}
+.papers p,.year,footer{color:var(--muted);font-size:.88rem}
+.papers p{margin:0}
+footer .wrap{border-top:1px solid var(--line);padding:13px 0 25px}
+@media(max-width:420px){.wrap,.bar{width:calc(100% - 32px)}main{padding-top:22px}nav{column-gap:.85rem}}

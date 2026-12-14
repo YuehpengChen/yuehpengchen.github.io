@@ -174,7 +174,7 @@ section[id], li[id], p[id] { scroll-margin-top: 1.2rem; }
 .roster {
   display: flex;
   flex-wrap: wrap;
-  gap: .7rem clamp(1.35rem, 4vw, 3.2rem);
+  gap: .7rem clamp(1.35rem, 3.1vw, 3.2rem);
   list-style: none;
   padding: 1.2rem 0 .8rem;
   margin: 0;
@@ -227,7 +227,7 @@ section[id], li[id], p[id] { scroll-margin-top: 1.2rem; }
   .pub-tools { gap: .6rem; }
   .pub-tools label, .pub-tools input { width: 100%; }
   .pub-tools .links { gap: 0 .8rem; font-size: .865rem; }
-  .roster { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: .5rem; }
+  .roster { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: .5rem; }
   .papers li, .record-list li, .lab .record-list li { grid-template-columns: minmax(0,1fr); gap: .33rem; padding: 1.15rem 0; }
   .publication-group .papers h3, .papers h3 { font-size: 1.06rem; }
   .courses span:first-child { font-size: 1.06rem; }

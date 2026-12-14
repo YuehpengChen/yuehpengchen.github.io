@@ -1,26 +1,92 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Yueh-Peng Chen (陳嶽鵬), Assistant Professor at Chang Gung University. Medical imaging AI, clinical software, and selected publications and teaching resources.">
-<title>Home · Yueh-Peng Chen 陳嶽鵬</title>
-<link rel="stylesheet" href="style.css?v=plain">
-<script>
-const oldSections={'#research':'projects.html','#publications':'publications.html','#teaching':'teaching.html','#contact':'contact.html'};
-if(Object.hasOwn(oldSections,location.hash)) location.replace(oldSections[location.hash]);
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yueh-Peng Chen 陳嶽鵬 · Chang Gung University</title>
+  <meta name="description" content="Yueh-Peng Chen (陳嶽鵬), Assistant Professor at Chang Gung University. Neuroscience, medical imaging, machine learning and rehabilitation.">
+  <link rel="canonical" href="https://yuehpengchen.github.io/">
+  <link rel="alternate" hreflang="en" href="https://yuehpengchen.github.io/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://yuehpengchen.github.io/zh/">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=20261214">
+  <script>
+    const sections = {
+      '#research': 'projects.html',
+      '#publications': 'publications.html',
+      '#lab': 'lab.html',
+      '#patents': 'patents.html',
+      '#awards': 'awards.html',
+      '#contact': 'contact.html',
+      '#teaching': 'teaching.html'
+    };
+    function followSection() {
+      if (sections[location.hash]) location.replace(sections[location.hash]);
+    }
+    followSection();
+    window.addEventListener('hashchange', followSection);
+  </script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header><div class="bar"><a class="brand" href="./">Yueh-Peng Chen</a><nav aria-label="Main navigation"><a href="./" aria-current="page">Home</a><a href="https://www.cgu.edu.tw/ai/FullTimeProfessorManagement/Detail/41474cef-8394-4782-9376-05d6e1b5e152?nodeId=17060">Profile</a><a href="projects.html">Projects</a><a href="publications.html">Publications</a><a href="teaching.html">Teaching</a><a href="contact.html">Contact</a></nav></div></header>
-<main id="main" class="wrap home"><div class="intro" id="home">
-<div><h1>Yueh-Peng Chen <span lang="zh-Hant">陳嶽鵬</span></h1>
-<p>I am an Assistant Professor in the Master’s Program in Smart Medicine Innovation at <a href="https://www.cgu.edu.tw/ai/FullTimeProfessorManagement/Detail/41474cef-8394-4782-9376-05d6e1b5e152?nodeId=17060">Chang Gung University</a>.</p>
-<p>I develop <strong>artificial intelligence for medical imaging and clinical software</strong>. My research focuses on measuring anatomy in pediatric ultrasound and assessing bone health from routine radiographs. Explore my <a href="projects.html">research projects</a> and <a href="publications.html">selected publications</a>.</p>
-</div></div>
-<p lang="zh-Hant">我是長庚大學智慧醫療創新碩士學位學程助理教授。研究重點是把醫學影像 AI 做成可在臨床驗證的工具，包括兒科超音波的自動量測，以及利用例行 X 光影像評估骨骼健康。</p>
-<p>For questions about my research, please <a href="mailto:D000019160@cgu.edu.tw">email me</a>.</p></main>
-<footer><div class="wrap">© Yueh-Peng Chen · <a href="https://github.com/YuehpengChen">GitHub</a></div></footer>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./" aria-label="Yueh-Peng Chen, home">YPC</a>
+      <nav aria-label="Main navigation">
+        <a href="./" aria-current="page">Home</a>
+        <a href="projects.html">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="lab.html">Lab<span class="lab-extra"> members</span></a>
+        <a href="patents.html">Patents</a>
+        <a href="awards.html">Awards</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="language" href="zh/" hreflang="zh-Hant" lang="zh-Hant">中文</a>
+    </div>
+  </header>
+  <main class="wrap index" id="main">
+    <section class="intro" id="home" aria-labelledby="name">
+      <div>
+        <h1 id="name">Yueh-Peng Chen <span lang="zh-Hant">陳嶽鵬</span></h1>
+        <p class="position">Assistant Professor, Chang Gung University</p>
+        <p class="program">Master of Science Degree Program in Innovation for Smart Medicine</p>
+        <div class="bio">
+          <p>I work with clinicians and engineers at Chang Gung University to develop medical imaging software. We measure joint angles on infant ultrasound scans and study whether routine X-rays can help identify people who may benefit from a bone density assessment.</p>
+          <p>I earned my PhD in neuroscience at National Yang-Ming University, where I recorded signals from the visual cortex of macaques to study how the brain recognizes objects. As a postdoctoral researcher at Chang Gung, I turned to touch and how we sense the direction of movement across a fingertip.</p>
+          <p>One question connects that work to my <a href="projects.html">research in medical imaging and rehabilitation</a>. When a computer gives us a number, how do we know what it measures? I work with physicians to trace a prediction back to the evidence behind it and to understand when an error might change a clinical decision.</p>
+        </div>
+      </div>
+      <aside class="profile" aria-label="Contact and profiles">
+        <div class="links profiles"><a href="mailto:yuepengc@gmail.com"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>yuepengc@gmail.com</a> <a href="https://scholar.google.com/citations?user=0jQqgIAAAAAJ">Google Scholar<span aria-hidden="true" class="external">↗</span></a> <a href="https://www.cgu.edu.tw/ai-en/FullTimeProfessorManagement/Detail/665bb96f-0bdc-40e8-8367-121252f61d71?nodeId=17152">Faculty profile<span aria-hidden="true" class="external">↗</span></a> <a href="https://github.com/YuehpengChen">GitHub<span aria-hidden="true" class="external">↗</span></a></div>
+      </aside>
+    </section>
+    <section aria-labelledby="recent-title">
+      <div class="section-title">
+        <h2 id="recent-title">Selected work</h2>
+        <a class="more" href="publications.html">All publications <span aria-hidden="true">→</span></a>
+      </div>
+      <ol class="papers recent" role="list">
+        <li id="spine">
+          <time datetime="2026">2026</time>
+          <div>
+            <h3><a href="https://doi.org/10.1109/TBME.2026.3681106">Spinal Cord Ultrasonography Stitching for Detection of Tethered Cord Syndrome</a></h3>
+            <p class="journal" lang="en"><cite>IEEE Transactions on Biomedical Engineering</cite></p>
+          </div>
+        </li>
+        <li id="fractures">
+          <time datetime="2026">2026</time>
+          <div>
+            <h3><a href="https://doi.org/10.2106/JBJS.24.00579">Minimizing Missed Diagnoses of Tibial Plateau Fractures: The Role of AI in Radiographic Evaluation</a></h3>
+            <p class="journal" lang="en"><cite>The Journal of Bone and Joint Surgery</cite></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© Yueh-Peng Chen</span>
+    <a href="https://www.cgu.edu.tw/ai-en/FullTimeProfessorManagement/Detail/665bb96f-0bdc-40e8-8367-121252f61d71?nodeId=17152">Chang Gung University<span aria-hidden="true" class="external">↗</span></a>
+  </footer>
 </body>
 </html>

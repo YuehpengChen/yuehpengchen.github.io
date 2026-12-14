@@ -1,22 +1,62 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Yueh-Peng Chen (陳嶽鵬), Assistant Professor at Chang Gung University. Medical imaging AI, clinical software, and selected publications and teaching resources.">
-<title>Projects · Yueh-Peng Chen 陳嶽鵬</title>
-<link rel="stylesheet" href="style.css?v=plain">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research · Yueh-Peng Chen</title>
+  <meta name="description" content="How Yueh-Peng Chen studies perception, connects anatomical measurements to medical images and tests predictions for clinical decisions in rehabilitation.">
+  <link rel="canonical" href="https://yuehpengchen.github.io/projects.html">
+  <link rel="alternate" hreflang="en" href="https://yuehpengchen.github.io/projects.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://yuehpengchen.github.io/zh/projects.html">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=20261214">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header><div class="bar"><a class="brand" href="./">Yueh-Peng Chen</a><nav aria-label="Main navigation"><a href="./">Home</a><a href="https://www.cgu.edu.tw/ai/FullTimeProfessorManagement/Detail/41474cef-8394-4782-9376-05d6e1b5e152?nodeId=17060">Profile</a><a href="projects.html" aria-current="page">Projects</a><a href="publications.html">Publications</a><a href="teaching.html">Teaching</a><a href="contact.html">Contact</a></nav></div></header>
-<main id="main" class="wrap inside">
-<h1 id="research-title">Projects <span lang="zh-Hant">研究計畫</span></h1>
-<div class="research">
-<article><h3>Pediatric ultrasound</h3><p>Image analysis for pediatric anatomical measurements, with work on the spine, brain, and hip.</p><a href="https://yuehpengchen.github.io/hip-ultrasound-editing/">Hip ultrasound editing demo <span aria-hidden="true">↗</span></a></article>
-<article><h3>Bone health from routine X-rays</h3><p>Deep learning for bone mineral density estimation and osteoporosis screening using radiographs acquired in routine care.</p><a href="https://pubmed.ncbi.nlm.nih.gov/38677502/">Lumbar bone density study <span aria-hidden="true">↗</span></a></article>
-</div>
-</main>
-<footer><div class="wrap">© Yueh-Peng Chen · <a href="https://github.com/YuehpengChen">GitHub</a></div></footer>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./" aria-label="Yueh-Peng Chen, home">YPC</a>
+      <nav aria-label="Main navigation">
+        <a href="./">Home</a>
+        <a href="projects.html" aria-current="page">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="lab.html">Lab<span class="lab-extra"> members</span></a>
+        <a href="patents.html">Patents</a>
+        <a href="awards.html">Awards</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="language" href="zh/projects.html" hreflang="zh-Hant" lang="zh-Hant">中文</a>
+    </div>
+  </header>
+  <main class="wrap projects" id="main">
+    <h1>Research</h1>
+    <article class="story">
+      <p class="lead">If you turn your head while something rolls across your fingertip, does it still feel as if it is moving in the same direction?</p>
+      <figure class="touch">
+        <a href="figures/touch.jpg"><img src="figures/touch.jpg" width="1215" height="1620" alt="A textured ball moves across a fingertip. The diagram shows how head and finger orientation are controlled."></a>
+        <figcaption>The apparatus controls the motion at the fingertip. The participant reports the direction on a screen.
+          <small lang="en"><a href="https://doi.org/10.1038/s41598-020-62327-x">Chen et al., <cite>Scientific Reports (2020)</cite>, Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
+        </figcaption>
+      </figure>
+      <p>I came to this question through vision. In graduate school, we recorded the activity of groups of neurons in the part of the brain that helps us recognize objects. A familiar object can look quite different when it turns or when the light changes. We wanted to know how much information about its identity we could recover from <a href="publications.html#vision">patterns of neural activity</a> across those changes.</p>
+      <p>At Chang Gung, my colleagues and I studied a similar problem through touch. We used a grooved metal ball to deliver a precise motion to a fingertip. Participants indicated the direction they felt on a screen. As we varied the angle between the head and finger, the difference between the reported and actual directions <a href="publications.html#touch">shifted systematically</a>. To understand the error, we had to know how the participant was positioned.</p>
+      <p id="ultrasound">That experience shapes how I approach ultrasound. When two readings differ by a few degrees, I want to see where the difference began. In an <a href="publications.html#hip">infant hip scan</a>, for example, the angles we use to describe the shape of the socket depend on where we place five anatomical landmarks. Our software locates the points first, then draws the lines and measures the angles. A clinician can trace a surprising result back to the point that moved.</p>
+      <figure class="hip-ultrasound">
+        <a href="figures/hip-ultrasound.jpg"><img src="figures/hip-ultrasound.jpg" width="1654" height="1405" alt="Five landmarks on an infant hip ultrasound define a baseline and two lines for the alpha and beta angles." loading="lazy"></a>
+        <figcaption>The five points in B define the lines used to measure the two angles in E.
+          <small lang="en"><a href="https://doi.org/10.1016/j.bj.2023.100614">Chen et al., <cite>Biomedical Journal (2024)</cite>, Fig. 1</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></small>
+        </figcaption>
+      </figure>
+      <p>Sometimes the information we need lies outside a single frame. A newborn’s lower spine extends beyond the field of view of an ultrasound probe. We use the vertebrae visible in overlapping scans to <a href="publications.html#spine">stitch the images together</a>, so the end of the spinal cord and the vertebrae that locate it can be seen in the same view.</p>
+      <p id="bone">An X-ray raises a different question. Could an image already taken for another reason help us decide who might benefit from a bone density test? We paired <a href="publications.html#hand">hand</a> and <a href="publications.html#abdomen">abdominal X-rays</a> with measurements from dedicated bone density scans. That gave us two ways to examine our models. How close was the estimate to the measurement, and which people with low bone density would the screen miss?</p>
+      <p id="rehabilitation">In rehabilitation, the choice of what to predict matters just as much. For a person recovering from a stroke, <a href="publications.html#walking">regaining the ability to walk</a> and <a href="publications.html#jner">successfully fitting a powered exoskeleton</a> are different outcomes. I work with rehabilitation teams to define each outcome before we build a model. That is where I like to begin a collaboration, with the decision a clinician and a patient need to make together.</p>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Yueh-Peng Chen</span>
+    <a href="https://www.cgu.edu.tw/ai-en/FullTimeProfessorManagement/Detail/665bb96f-0bdc-40e8-8367-121252f61d71?nodeId=17152">Chang Gung University<span aria-hidden="true" class="external">↗</span></a>
+  </footer>
+  <script src="language.js"></script>
 </body>
 </html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>陳嶽鵬 Yueh-Peng Chen · 長庚大學</title>
+  <meta name="description" content="陳嶽鵬，長庚大學智慧醫療創新碩士學位學程助理教授。從視覺與觸覺的神經科學研究，走向醫學影像分析、機器學習與復健。">
+  <link rel="canonical" href="https://yuehpengchen.github.io/zh/">
+  <link rel="alternate" hreflang="en" href="https://yuehpengchen.github.io/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://yuehpengchen.github.io/zh/">
+  <link rel="icon" href="../mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css?v=20261214">
+  <script>
+    const sections = {
+      '#research': 'projects.html',
+      '#publications': 'publications.html',
+      '#lab': 'lab.html',
+      '#patents': 'patents.html',
+      '#awards': 'awards.html',
+      '#contact': 'contact.html',
+      '#teaching': 'teaching.html'
+    };
+    function followSection() {
+      if (sections[location.hash]) location.replace(sections[location.hash]);
+    }
+    followSection();
+    window.addEventListener('hashchange', followSection);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./" aria-label="陳嶽鵬，首頁">YPC</a>
+      <nav aria-label="主要選單">
+        <a href="./" aria-current="page">首頁</a>
+        <a href="projects.html">研究</a>
+        <a href="publications.html">論文</a>
+        <a href="teaching.html">教學</a>
+        <a href="lab.html">成員</a>
+        <a href="patents.html">專利</a>
+        <a href="awards.html">獲獎</a>
+        <a href="contact.html">聯絡</a>
+      </nav>
+      <a class="language" href="../" hreflang="en" lang="en">English</a>
+    </div>
+  </header>
+  <main class="wrap index" id="main">
+    <section class="intro" id="home" aria-labelledby="name">
+      <div>
+        <h1 id="name">陳嶽鵬 <span lang="en">Yueh-Peng Chen</span></h1>
+        <p class="position">長庚大學助理教授</p>
+        <p class="program">智慧醫療創新碩士學位學程</p>
+        <div class="bio">
+          <p>我是陳嶽鵬，在長庚大學智慧醫療創新碩士學位學程任教。我和臨床醫師、工程師一起開發醫學影像分析軟體，研究如何在嬰兒超音波影像上量測關節角度，以及如何利用例行 X 光檢查，找出可能需要進一步評估骨密度的人。</p>
+          <p>我在國立陽明大學神經科學研究所取得博士學位，當時記錄獼猴視覺皮質的神經訊號，研究大腦如何辨認物體。到長庚做博士後研究時，我開始研究觸覺，想了解人怎麼從指尖感覺物體移動的方向。</p>
+          <p>從神經訊號到醫學影像，我一直很在意一件事。當電腦算出一個數字，我們怎麼知道它量到了什麼？現在做<a href="projects.html">醫學影像與復健研究</a>時，我會和醫師一起檢查模型根據哪些線索做判斷，以及哪些誤差可能影響下一步的決定。</p>
+        </div>
+      </div>
+      <aside class="profile" aria-label="聯絡與學術檔案">
+        <div class="links profiles"><a href="mailto:yuepengc@gmail.com"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>yuepengc@gmail.com</a> <a href="https://scholar.google.com/citations?user=0jQqgIAAAAAJ">Google Scholar<span aria-hidden="true" class="external">↗</span></a> <a href="https://www.cgu.edu.tw/ai/FullTimeProfessorManagement/Detail/41474cef-8394-4782-9376-05d6e1b5e152?nodeId=17060">長庚大學教師簡介<span aria-hidden="true" class="external">↗</span></a> <a href="https://github.com/YuehpengChen">GitHub<span aria-hidden="true" class="external">↗</span></a></div>
+      </aside>
+    </section>
+    <section aria-labelledby="recent-title">
+      <div class="section-title">
+        <h2 id="recent-title">代表論文</h2>
+        <a class="more" href="publications.html">全部論文 <span aria-hidden="true">→</span></a>
+      </div>
+      <ol class="papers recent" role="list">
+        <li id="spine">
+          <time datetime="2026">2026</time>
+          <div>
+            <h3><a href="https://doi.org/10.1109/TBME.2026.3681106">拼接新生兒脊椎超音波影像，協助辨識脊髓牽扯症</a></h3>
+            <p class="journal" lang="en"><cite>IEEE Transactions on Biomedical Engineering</cite></p>
+          </div>
+        </li>
+        <li id="fractures">
+          <time datetime="2026">2026</time>
+          <div>
+            <h3><a href="https://doi.org/10.2106/JBJS.24.00579">人工智慧輔助 X 光判讀，減少脛骨平台骨折漏診</a></h3>
+            <p class="journal" lang="en"><cite>The Journal of Bone and Joint Surgery</cite></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© Yueh-Peng Chen</span>
+    <a href="https://www.cgu.edu.tw/ai/FullTimeProfessorManagement/Detail/41474cef-8394-4782-9376-05d6e1b5e152?nodeId=17060">長庚大學<span aria-hidden="true" class="external">↗</span></a>
+  </footer>
+</body>
+</html>

@@ -8,11 +8,13 @@
   <link rel="canonical" href="https://yuehpengchen.github.io/">
   <link rel="alternate" hreflang="en" href="https://yuehpengchen.github.io/">
   <link rel="alternate" hreflang="zh-Hant" href="https://yuehpengchen.github.io/zh/">
-  <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=20261214">
+  <link rel="icon" href="mark.svg?v=2" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=20261214b">
   <script>
     const sections = {
-      '#research': 'projects.html',
+      '#research': 'publications.html',
+      '#spine': 'publications.html#spine',
+      '#fractures': 'publications.html#fractures',
       '#publications': 'publications.html',
       '#lab': 'lab.html',
       '#patents': 'patents.html',
@@ -31,18 +33,16 @@
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="./" aria-label="Yueh-Peng Chen, home">YPC</a>
       <nav aria-label="Main navigation">
         <a href="./" aria-current="page">Home</a>
-        <a href="projects.html">Research</a>
         <a href="publications.html">Publications</a>
         <a href="teaching.html">Teaching</a>
         <a href="lab.html">Lab<span class="lab-extra"> members</span></a>
         <a href="patents.html">Patents</a>
         <a href="awards.html">Awards</a>
         <a href="contact.html">Contact</a>
+        <a class="language" href="zh/" hreflang="zh-Hant" lang="zh-Hant">中文</a>
       </nav>
-      <a class="language" href="zh/" hreflang="zh-Hant" lang="zh-Hant">中文</a>
     </div>
   </header>
   <main class="wrap index" id="main">
@@ -52,36 +52,15 @@
         <p class="position">Assistant Professor, Chang Gung University</p>
         <p class="program">Master of Science Degree Program in Innovation for Smart Medicine</p>
         <div class="bio">
-          <p>I work with clinicians and engineers at Chang Gung University to develop medical imaging software. We measure joint angles on infant ultrasound scans and study whether routine X-rays can help identify people who may benefit from a bone density assessment.</p>
-          <p>I earned my PhD in neuroscience at National Yang-Ming University, where I recorded signals from the visual cortex of macaques to study how the brain recognizes objects. As a postdoctoral researcher at Chang Gung, I turned to touch and how we sense the direction of movement across a fingertip.</p>
-          <p>One question connects that work to my <a href="projects.html">research in medical imaging and rehabilitation</a>. When a computer gives us a number, how do we know what it measures? I work with physicians to trace a prediction back to the evidence behind it and to understand when an error might change a clinical decision.</p>
+          <p>My work spans computational neuroscience and artificial intelligence in medicine. I work with clinicians at Chang Gung Memorial Hospital to develop software for pediatric ultrasound and to assess osteoporosis and fracture risk from routine X-rays. In rehabilitation medicine, I study the factors that predict whether people will regain the ability to walk after a stroke.</p>
+          <p>I studied life science at National Taiwan Normal University and earned my PhD in neuroscience at National Yang-Ming University in 2015. I first used machine learning to study how the brain recognizes objects. We recorded activity in the visual cortex of macaques and used the firing patterns of groups of neurons to infer which object an animal was viewing.</p>
+          <p>As a postdoctoral fellow in rehabilitation medicine at Linkou Chang Gung Memorial Hospital, I studied how we sense the direction of motion across a fingertip. In 2019, I joined the hospital’s Center for Artificial Intelligence in Medicine, first as a postdoctoral fellow and later as an assistant research fellow. There I began developing medical imaging software with physicians and engineers. Our <a href="patents.html#I801273">system for detecting free air in the abdominal cavity</a> on CT scans won a gold medal at Taiwan’s 2024 National Invention and Creation Awards.</p>
+          <p>I joined the faculty at Chang Gung University in 2023. My <a href="teaching.html">courses</a> cover brain and cognitive science, machine learning, natural language processing, and software development for medical devices. <a href="lab.html">Students in my lab</a> have worked on stitching together ultrasound images of the neonatal spine, assessing infant posture, and building a photo album that people can search in everyday language.</p>
         </div>
       </div>
       <aside class="profile" aria-label="Contact and profiles">
         <div class="links profiles"><a href="mailto:yuepengc@gmail.com"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>yuepengc@gmail.com</a> <a href="https://scholar.google.com/citations?user=0jQqgIAAAAAJ">Google Scholar<span aria-hidden="true" class="external">↗</span></a> <a href="https://www.cgu.edu.tw/ai-en/FullTimeProfessorManagement/Detail/665bb96f-0bdc-40e8-8367-121252f61d71?nodeId=17152">Faculty profile<span aria-hidden="true" class="external">↗</span></a> <a href="https://github.com/YuehpengChen">GitHub<span aria-hidden="true" class="external">↗</span></a></div>
       </aside>
-    </section>
-    <section aria-labelledby="recent-title">
-      <div class="section-title">
-        <h2 id="recent-title">Selected work</h2>
-        <a class="more" href="publications.html">All publications <span aria-hidden="true">→</span></a>
-      </div>
-      <ol class="papers recent" role="list">
-        <li id="spine">
-          <time datetime="2026">2026</time>
-          <div>
-            <h3><a href="https://doi.org/10.1109/TBME.2026.3681106">Spinal Cord Ultrasonography Stitching for Detection of Tethered Cord Syndrome</a></h3>
-            <p class="journal" lang="en"><cite>IEEE Transactions on Biomedical Engineering</cite></p>
-          </div>
-        </li>
-        <li id="fractures">
-          <time datetime="2026">2026</time>
-          <div>
-            <h3><a href="https://doi.org/10.2106/JBJS.24.00579">Minimizing Missed Diagnoses of Tibial Plateau Fractures: The Role of AI in Radiographic Evaluation</a></h3>
-            <p class="journal" lang="en"><cite>The Journal of Bone and Joint Surgery</cite></p>
-          </div>
-        </li>
-      </ol>
     </section>
   </main>
   <footer class="wrap">

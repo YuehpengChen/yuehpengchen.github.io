@@ -4,8 +4,7 @@ Static site served by GitHub Pages from the root of `main`. The English pages ar
 at the root and the Traditional Chinese pages are in `zh/`. Update corresponding
 pages together. The language links keep visitors on the same topic.
 
-- `index.html` — biography, profile links and selected publications
-- `projects.html` — illustrated research narrative with links to the papers
+- `index.html` — biography and profile links
 - `publications.html` — accepted articles, journal articles and conference work
 - `teaching.html` — five courses with Traditional Chinese and English titles
 - `lab.html` — graduate researchers, alumni, undergraduate research and capstone teams
@@ -19,10 +18,8 @@ section links when switching languages. Legacy home page bookmarks such as
 in the browser. Move accepted work into the journal list when it is published,
 retaining the original ID and adding the DOI. Attach corrections to the article.
 
-Use only published figures. Preserve the attribution and license on both pages.
-
-- `figures/touch.jpg` — [Chen et al., Scientific Reports, Fig. 1](https://doi.org/10.1038/s41598-020-62327-x) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- `figures/hip-ultrasound.jpg` — [Chen et al., Biomedical Journal, Fig. 1](https://doi.org/10.1016/j.bj.2023.100614) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+The former `projects.html` pages redirect to the publications list in the same
+language. Old home page links to individual articles open their full entries.
 
 Check advising credits before adding student work or awards. Keep the course
 list as confirmed by the instructor. Keep private correspondence, student
